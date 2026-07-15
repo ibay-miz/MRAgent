@@ -1,0 +1,9 @@
+# Ignore Environment Variables (API Keys)
+.env
+
+# Ignore Virtual Environment
+venv/
+__pycache__/
+
+# Ignore ChromaDB local storage (if it generates a database folder like chroma_db/)
+chroma_db/
